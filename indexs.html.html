@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+
+      background:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url('babu.jpeg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: white;
+      text-align: center;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(10px);
+      padding: 25px;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 350px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    h1 { color: #ff4b5c; }
+    p { font-size: 14px; line-height: 1.5; }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      background: #ff4b5c;
+      color: white;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    #message {
+      display: none;
+      margin-top: 15px;
+      font-size: 18px;
+      color: #fff;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.7); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    /* Mobile ke liye extra smooth */
+    @media (max-width: 480px) {
+      h1 { font-size: 22px; }
+      p { font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>I'm Sorry ❤️</h1>
+    <p>Hey Sweetheart,</p>
+    <p>I really didn’t mean to hurt you 😔</p>
+    <p>Itna dil mat dukhana kbhi 🥺</p>
+    <button onclick="showMessage()">Click Me</button>
+    <div id="message">I Love You So Much ❤️🥺</div>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById('message').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
